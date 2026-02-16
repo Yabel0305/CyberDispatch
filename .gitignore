@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build folders (très important !)
+[Bb]in/
+[Oo]bj/
+
+# Autres fichiers temporaires
+*.log
+Thumbs.db

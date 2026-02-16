@@ -1,0 +1,6 @@
+@CyberDispatch.API_HostAddress = http://localhost:5216
+
+GET {{CyberDispatch.API_HostAddress}}/
+Accept: application/json
+
+###
